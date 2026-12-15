@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1882-process-tasks-using-servers) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1301-number-of-paths-with-max-score) |
+| [1992-find-all-groups-of-farmland](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -447,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
