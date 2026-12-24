@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0628-maximum-product-of-three-numbers) |
@@ -677,4 +678,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
