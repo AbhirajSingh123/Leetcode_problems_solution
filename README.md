@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
@@ -505,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
