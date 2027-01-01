@@ -391,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0278-first-bad-version) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -691,4 +692,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AbhirajSingh123/Leetcode_problems_solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
